@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Flame On Restaurant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<style>
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#0f0f0f;
+color:white;
+}
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 30px;
+background:black;
+position:fixed;
+width:100%;
+top:0;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+}
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#ff3c00,#ff7300);
+animation:fadeIn 2s ease-in;
+text-align:center;
+}
+.hero h1{
+font-size:40px;
+}
+.btn{
+padding:12px 25px;
+background:black;
+color:white;
+border:none;
+border-radius:30px;
+margin-top:20px;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{
+background:white;
+color:black;
+}
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div>🔥 Flame On</div>
+<div>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="admin.html">Admin</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Welcome to Flame On</h1>
+<p>Where Taste Meets Fire 🔥</p>
+<a href="menu.html"><button class="btn">Order Now</button></a>
+</div>
+
+</body>
+</html>
